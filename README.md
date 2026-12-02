@@ -13,6 +13,6 @@ Software engineer and M.S. student in Robotics & Autonomous Systems (AI) at Ariz
 Python · C++ · PyTorch · OpenCV · React · Docker · Linux · Git · SQL
 
 ## Contact
-[LinkedIn](https://www.linkedin.com/in/hunter-flechsig-90a4b5230/) · hunterflechsig@gmail.com · [Resume](RESUME_LINK)
+[LinkedIn](https://www.linkedin.com/in/hunter-flechsig-90a4b5230/) · hunterflechsig@gmail.com · [Resume](Hunter_Flechsig_Resume.pdf)
 
 Open to software engineering, AI/ML, and computer vision roles starting after May 2027.
